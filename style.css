@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #2f3944;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.clock {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  position: relative;
+  background: radial-gradient(circle, #1f2933, #111);
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+/* numbers */
+.numbers {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.numbers span {
+  position: absolute;
+  color: #ccc;
+  font-size: 14px;
+  transform: translate(-50%, -50%);
+}
+
+/* hands */
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  transform: translateX(-50%);
+  border-radius: 5px;
+}
+
+.hour {
+  width: 6px;
+  height: 60px;
+  background: #ff4d4d;
+  box-shadow: 0 0 10px red;
+}
+
+.minute {
+  width: 4px;
+  height: 90px;
+  background: #00ff99;
+  box-shadow: 0 0 10px #00ff99;
+}
+
+.second {
+  width: 2px;
+  height: 110px;
+  background: #ffd633;
+  box-shadow: 0 0 10px #ffd633;
+}
+
+/* glowing dots */
+.dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+
+
+/* arcs */
+.arc {
+  position: absolute;
+  border-radius: 50%;
+  border: 3px solid transparent;
+}
